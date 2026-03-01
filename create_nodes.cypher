@@ -1,0 +1,11 @@
+CREATE (:Component {name: 'Frontend'});
+CREATE (:Component {name: 'API Gateway'});
+CREATE (:Component {name: 'Student Service'});
+CREATE (:Component {name: 'Course Service'});
+CREATE (:Component {name: 'Financial Service'});
+CREATE (:Component {name: 'Document Service'});
+CREATE (:Component {name: 'Relational DB'});
+CREATE (:Component {name: 'Blob Storage'});
+CREATE (:Component {name: 'Cache Layer'});
+CREATE (:Component {name: 'Logging & Monitoring'});
+CREATE (:Component {name: 'Backup & Redundancy'});
